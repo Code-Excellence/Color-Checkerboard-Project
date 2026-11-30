@@ -30,7 +30,7 @@ The layout is built using table rows ("tr") and data cells ("td"). Alternating b
 
 ## Live Demo
 
-[View Color Checkerboard Project](https://bint-e-farooq12.github.io/Color-Checkerboard-Project/)
+[View Color Checkerboard Project](https://code-excellence.github.io/Color-Checkerboard-Project/)
 
 ---
 
