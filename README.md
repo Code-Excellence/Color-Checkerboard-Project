@@ -35,3 +35,7 @@ The layout is built using table rows ("tr") and data cells ("td"). Alternating b
 ---
 
 This project represents my early hands-on practice with HTML and my ability to apply learned concepts to a practical task under a time limit.
+
+---
+
+Designed & developed by **CODE.EXCELLENCE**
